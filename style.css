@@ -1,0 +1,175 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#cbd5e1;
+}
+
+/* Search Section */
+
+.search-section{
+    width:90%;
+    max-width:900px;
+    margin:20px auto;
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.search-section input{
+    flex:1;
+    min-width:250px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+.search-section select{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Messages */
+
+.message{
+    text-align:center;
+    margin:20px;
+    font-size:18px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Products Grid */
+
+#productsContainer{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Product Card */
+
+.product-card{
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:white;
+    padding:20px;
+}
+
+.product-info{
+    padding:20px;
+}
+
+.product-info h3{
+    font-size:18px;
+    margin-bottom:10px;
+    height:48px;
+    overflow:hidden;
+}
+
+.category{
+    color:#94a3b8;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:22px;
+    color:#38bdf8;
+    font-weight:bold;
+}
+
+/* Pagination */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin:40px;
+}
+
+.pagination button{
+    background:#3b82f6;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.pagination button:hover{
+    background:#2563eb;
+}
+
+#pageNumber{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+.search-section{
+    flex-direction:column;
+}
+
+.search-section input,
+.search-section select{
+    width:100%;
+}
+
+}

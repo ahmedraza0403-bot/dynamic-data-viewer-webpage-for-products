@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Data Viewer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Dynamic Data Viewer</h1>
+        <p>Browse products using a live REST API</p>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+        </select>
+
+    </section>
+
+    <!-- Loading Message -->
+    <div id="loading" class="message">
+        Loading products...
+    </div>
+
+    <!-- Error Message -->
+    <div id="error" class="message hidden">
+        Something went wrong!
+    </div>
+
+    <!-- Products -->
+    <main id="productsContainer">
+
+    </main>
+
+    <!-- Pagination -->
+    <div class="pagination">
+
+        <button id="prevBtn">Previous</button>
+
+        <span id="pageNumber">1</span>
+
+        <button id="nextBtn">Next</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
